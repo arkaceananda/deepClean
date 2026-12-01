@@ -1,0 +1,12 @@
+[Unit]
+Description=deepclean Telegram bot
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=%h/GolandProjects/deepClean/deepclean-bot
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

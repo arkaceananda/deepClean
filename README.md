@@ -141,6 +141,18 @@ Bot commands:
 
 Bot only responds to the configured chat id.
 
+## Run bot as systemd user service
+
+```bash
+mkdir -p ~/.config/systemd/user
+cp deploy/deepclean-bot.service ~/.config/systemd/user/
+systemctl --user daemon-reload
+systemctl --user enable --now deepclean-bot
+systemctl --user status deepclean-bot
+```
+
+Bot akan auto-start saat login dan restart jika crash.
+
 ## TUI (config editor)
 
 Build and run in a real terminal (not IDE run panel):
